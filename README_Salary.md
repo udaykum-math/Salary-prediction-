@@ -135,9 +135,9 @@ jupyter>=1.0
 
 ## 👤 Author
 
-**Your Name**  
-📧 your.email@example.com  
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile) | [GitHub](https://github.com/yourusername)
+**Uday Kumar**  
+📧 uday6384kumar@gmail.com  
+🔗 [LinkedIn](https://www.linkedin.com/in/uday-kumar-4a7095380/) | [GitHub](https://github.com/udaykum-math)
 
 ---
 
